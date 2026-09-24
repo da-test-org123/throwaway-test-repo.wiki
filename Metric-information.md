@@ -6,7 +6,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.Ads.SponsoredEnabled|||
 |Brave.AIChat.AcquisitionSource|||
 |Brave.AIChat.AvgPromptCount|||
-|Brave.AIChat.ChatCount|||
+|Brave.AIChat.ChatCount||2026-09-01|
 |Brave.AIChat.ChatCount.Nebula|||
 |Brave.AIChat.ChatHistoryUsage|||
 |Brave.AIChat.ContextLimits|||
@@ -15,7 +15,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.ContextMenu.MostUsedAction|||
 |Brave.AIChat.ContextMenu.PremiumUsages|||
 |Brave.AIChat.ConversationCount|||
-|Brave.AIChat.Enabled.2|||
+|Brave.AIChat.Enabled.2||2026-09-01|
 |Brave.AIChat.FirstChatPrompts|||
 |Brave.AIChat.FullPageSwitches|||
 |Brave.AIChat.LastUsageTime|||
@@ -32,7 +32,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.SkillMonthlyPrompts|||
 |Brave.AIChat.SkillsCount|||
 |Brave.AIChat.SkillsEntryPoint|||
-|Brave.AIChat.SkillsLastEngagementTime|||
+|Brave.AIChat.SkillsLastEngagementTime||2026-09-01|
 |Brave.AIChat.SkillsUsed|||
 |Brave.AIChat.SkillsWeeklySessions|||
 |Brave.AIChat.TabFocus.AvgTabCount|||
