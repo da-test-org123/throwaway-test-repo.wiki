@@ -9,6 +9,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.ChatCount||2026-09-01|
 |Brave.AIChat.ChatCount.Nebula|||
 |Brave.AIChat.ChatHistoryUsage|||
+|Brave.AIChat.ContextLimits|||
 |Brave.AIChat.ContextMenu.FreeUsages|||
 |Brave.AIChat.ContextMenu.LastUsageTime|||
 |Brave.AIChat.ContextMenu.MostUsedAction|||
@@ -76,6 +77,8 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.Core.PrimaryLang|||
 |Brave.Core.PrivateWindowUsed|||
 |Brave.Core.ProfileCount|||
+|Brave.Core.PWASourcePercent|||
+|Brave.Core.TabCount|||
 |Brave.Core.TorWindowUsed|||
 |Brave.Core.UsageDaily|||
 |Brave.Core.UsageMonthly|||
