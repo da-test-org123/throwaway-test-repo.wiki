@@ -66,7 +66,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.Core.FrequentTopSitesSourcePercent|||
 |Brave.Core.HistorySourcePercent|||
 |Brave.Core.IsDefault||2026-09-01|
-|Brave.Core.IsDefaultDaily.2|||
+|Brave.Core.IsDefaultDaily.2||2026-09-01|
 |Brave.Core.MediaSessionUsage.2|||
 |Brave.Core.Navigated|||
 |Brave.Core.NumberOfExtensions|||
