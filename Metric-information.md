@@ -15,7 +15,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.ContextMenu.MostUsedAction||2026-09-30|
 |Brave.AIChat.ContextMenu.PremiumUsages|||
 |Brave.AIChat.ConversationCount|||
-|Brave.AIChat.Enabled.2||2026-09-01|
+|Brave.AIChat.Enabled.2||2026-10-30|
 |Brave.AIChat.FirstChatPrompts|||
 |Brave.AIChat.FullPageSwitches|||
 |Brave.AIChat.LastUsageTime|||
