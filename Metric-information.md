@@ -34,15 +34,15 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.SkillsEntryPoint|||
 |Brave.AIChat.SkillsLastEngagementTime||2026-09-01|
 |Brave.AIChat.SkillsUsed|||
-|Brave.AIChat.SkillsWeeklySessions||2027-03-25|
+|Brave.AIChat.SkillsWeeklySessions|dandries (U05AWH54A6B)|2027-03-25|
 |Brave.AIChat.TabFocus.AvgTabCount|dandries (U05AWH54A6B)|2027-03-25|
 |Brave.AIChat.TabFocus.Enabled|dandries (U05AWH54A6B)|2027-03-25|
 |Brave.AIChat.TabFocus.LastUsageTime|dandries (U05AWH54A6B)|2027-03-25|
 |Brave.AIChat.TabFocus.MaxTabCount|dandries (U05AWH54A6B)|2027-03-25|
 |Brave.AIChat.TabFocus.SessionCount|dandries (U05AWH54A6B)|2027-03-25|
-|Brave.AIChat.UsageDaily.2||2026-12-25|
-|Brave.AIChat.UsageMonthly||2027-03-25|
-|Brave.AIChat.UsageWeekly||2027-03-25|
+|Brave.AIChat.UsageDaily.2|dandries (U05AWH54A6B)|2026-12-25|
+|Brave.AIChat.UsageMonthly|dandries (U05AWH54A6B)|2027-03-25|
+|Brave.AIChat.UsageWeekly|dandries (U05AWH54A6B)|2027-03-25|
 |Brave.AIChat.UsedConversationStarter|||
 |Brave.CaptchaCount.Cloudflare|||
 |Brave.CaptchaCount.Cloudflare.UserActivated|||
