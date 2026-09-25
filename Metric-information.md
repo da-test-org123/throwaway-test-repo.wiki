@@ -82,7 +82,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.Core.TorWindowUsed|||
 |Brave.Core.UsageDaily|dandries (U05AWH54A6B)|2028-07-02|
 |Brave.Core.UsageMonthly|dandries (U05AWH54A6B)|2029-11-30|
-|Brave.Core.WeeklyUsage||2027-03-25|
+|Brave.Core.WeeklyUsage|dandries (U05AWH54A6B)|2027-03-25|
 |Brave.Core.WeeklyUsage.Nebula||2027-03-25|
 |Brave.Core.WidevineEnabled|||
 |Brave.Core.WindowCount.2|||
