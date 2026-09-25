@@ -46,6 +46,12 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.UsedConversationStarter|||
 |Brave.CaptchaCount.Cloudflare|||
 |Brave.CaptchaCount.Cloudflare.UserActivated|||
+|Brave.CaptchaCount.Google||2026-12-25|
+|Brave.CaptchaCount.Google.UserActivated||2026-12-25|
+|Brave.CaptchaCount.hCaptcha||2026-12-25|
+|Brave.CaptchaCount.hCaptcha.UserActivated||2026-12-25|
+|Brave.CaptchaCount.Total||2026-12-25|
+|Brave.CaptchaCount.Total.UserActivated||2026-12-25|
 |Brave.Core.BookmarkCount|||
 |Brave.Core.BookmarksSourcePercent|||
 |Brave.Core.CombinedSearchStudy|||
