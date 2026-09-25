@@ -52,8 +52,8 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.CaptchaCount.hCaptcha.UserActivated|dandries (U05AWH54A6B)|2026-09-30|
 |Brave.CaptchaCount.Total|dandries (U05AWH54A6B)|2028-01-02|
 |Brave.CaptchaCount.Total.UserActivated|dandries (U05AWH54A6B)|2028-01-02|
-|Brave.Core.BookmarkCount||2026-09-30|
-|Brave.Core.BookmarksSourcePercent||2026-09-30|
+|Brave.Core.BookmarkCount||2026-10-30|
+|Brave.Core.BookmarksSourcePercent||2026-10-30|
 |Brave.Core.CombinedSearchStudy|||
 |Brave.Core.CrashReportsEnabled|||
 |Brave.Core.CustomTopSitesSourcePercent|||
