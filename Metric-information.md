@@ -2,17 +2,17 @@ The following table shows owners and the expiry date for each P3A metric.
 
 |Metric ID|Owner(s)|Expiry date|
 |---------|--------|-----------|
-|Brave.Ads.ClearData|||
+|Brave.Ads.ClearData||2026-09-30|
 |Brave.Ads.SponsoredEnabled|||
 |Brave.AIChat.AcquisitionSource|||
 |Brave.AIChat.AvgPromptCount|||
 |Brave.AIChat.ChatCount||2026-09-01|
 |Brave.AIChat.ChatCount.Nebula|||
 |Brave.AIChat.ChatHistoryUsage|||
-|Brave.AIChat.ContextLimits|||
+|Brave.AIChat.ContextLimits||2026-09-30|
 |Brave.AIChat.ContextMenu.FreeUsages|||
 |Brave.AIChat.ContextMenu.LastUsageTime|||
-|Brave.AIChat.ContextMenu.MostUsedAction|||
+|Brave.AIChat.ContextMenu.MostUsedAction||2026-09-30|
 |Brave.AIChat.ContextMenu.PremiumUsages|||
 |Brave.AIChat.ConversationCount|||
 |Brave.AIChat.Enabled.2||2026-09-01|
@@ -101,7 +101,7 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.Importer.ImporterSource.2|||
 |Brave.IOS.IsLikelyDefault|||
 |Brave.NTP.CustomizeUsageStatus.2|||
-|Brave.NTP.DefaultPage|||
+|Brave.NTP.DefaultPage||2026-09-30|
 |Brave.NTP.NewTabsCreatedDaily|||
 |Brave.NTP.OpeningScreenSwitch|||
 |Brave.NTP.SponsoredMediaType|||
