@@ -46,12 +46,12 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.UsedConversationStarter|||
 |Brave.CaptchaCount.Cloudflare|||
 |Brave.CaptchaCount.Cloudflare.UserActivated|||
-|Brave.CaptchaCount.Google||2026-12-25|
-|Brave.CaptchaCount.Google.UserActivated||2026-12-25|
-|Brave.CaptchaCount.hCaptcha||2026-12-25|
-|Brave.CaptchaCount.hCaptcha.UserActivated||2026-12-25|
-|Brave.CaptchaCount.Total||2026-12-25|
-|Brave.CaptchaCount.Total.UserActivated||2026-12-25|
+|Brave.CaptchaCount.Google|dandries (U05AWH54A6B)|2028-01-02|
+|Brave.CaptchaCount.Google.UserActivated|dandries (U05AWH54A6B)|2028-01-02|
+|Brave.CaptchaCount.hCaptcha|dandries (U05AWH54A6B)|2028-01-02|
+|Brave.CaptchaCount.hCaptcha.UserActivated|dandries (U05AWH54A6B)|2028-01-02|
+|Brave.CaptchaCount.Total|dandries (U05AWH54A6B)|2028-01-02|
+|Brave.CaptchaCount.Total.UserActivated|dandries (U05AWH54A6B)|2028-01-02|
 |Brave.Core.BookmarkCount|||
 |Brave.Core.BookmarksSourcePercent|||
 |Brave.Core.CombinedSearchStudy|||
