@@ -20,8 +20,8 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.FullPageSwitches|||
 |Brave.AIChat.LastUsageTime|||
 |Brave.AIChat.MaxChatDuration|||
-|Brave.AIChat.MostUsedContextSource|||
-|Brave.AIChat.MostUsedEntryPoint|||
+|Brave.AIChat.MostUsedContextSource||2026-09-30|
+|Brave.AIChat.MostUsedEntryPoint||2026-09-30|
 |Brave.AIChat.NewUserReturning|||
 |Brave.AIChat.OmniboxOpens|||
 |Brave.AIChat.OmniboxWeekCompare|||
