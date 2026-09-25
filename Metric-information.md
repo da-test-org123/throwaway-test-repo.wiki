@@ -24,6 +24,13 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.MostUsedEntryPoint|||
 |Brave.AIChat.NewUserReturning|||
 |Brave.AIChat.OmniboxOpens|||
+|Brave.AIChat.OmniboxWeekCompare|||
+|Brave.AIChat.PercentChatsWithSkill|||
+|Brave.AIChat.RateLimitStops|||
+|Brave.AIChat.SessionDurationWithSkill|||
+|Brave.AIChat.SkillAvgPrompts|||
+|Brave.AIChat.SkillMonthlyPrompts|||
+|Brave.AIChat.SkillsCount|||
 |Brave.AIChat.SkillsEntryPoint|||
 |Brave.AIChat.SkillsLastEngagementTime||2026-09-01|
 |Brave.AIChat.SkillsUsed|||
