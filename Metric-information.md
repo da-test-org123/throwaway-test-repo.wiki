@@ -34,6 +34,15 @@ The following table shows owners and the expiry date for each P3A metric.
 |Brave.AIChat.SkillsEntryPoint|||
 |Brave.AIChat.SkillsLastEngagementTime||2026-09-01|
 |Brave.AIChat.SkillsUsed|||
+|Brave.AIChat.SkillsWeeklySessions||2027-03-25|
+|Brave.AIChat.TabFocus.AvgTabCount||2027-03-25|
+|Brave.AIChat.TabFocus.Enabled||2027-03-25|
+|Brave.AIChat.TabFocus.LastUsageTime||2027-03-25|
+|Brave.AIChat.TabFocus.MaxTabCount||2027-03-25|
+|Brave.AIChat.TabFocus.SessionCount||2027-03-25|
+|Brave.AIChat.UsageDaily.2||2026-12-25|
+|Brave.AIChat.UsageMonthly||2027-03-25|
+|Brave.AIChat.UsageWeekly||2027-03-25|
 |Brave.AIChat.UsedConversationStarter|||
 |Brave.CaptchaCount.Cloudflare|||
 |Brave.CaptchaCount.Cloudflare.UserActivated|||
